@@ -1,8 +1,17 @@
 {
   "library": {
     "name": "Webflow React Code Components",
-    "components": ["./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"],
+    "components": [
+      "./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"
+    ],
     "bundleConfig": "./webpack.webflow.js",
     "globals": "./src/globals.webflow.ts"
+  },
+  "telemetry": {
+    "global": {
+      "allowTelemetry": true,
+      "lastPrompted": 1769878219636,
+      "version": "1.11.0"
+    }
   }
 }

@@ -3,7 +3,7 @@ type TBadgeProps = {
   variant: "Light" | "Dark";
 };
 
-export const Badge = ({ text, variant }: TBadgeProps) => (
+const Badge = ({ text, variant }: TBadgeProps) => (
   <span
     style={{
       backgroundColor: variant === "Light" ? "#eee" : "#000",
@@ -18,3 +18,5 @@ export const Badge = ({ text, variant }: TBadgeProps) => (
     {text}
   </span>
 );
+
+export default Badge;
