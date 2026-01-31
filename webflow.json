@@ -1,0 +1,8 @@
+{
+  "library": {
+    "name": "Webflow React Code Components",
+    "components": ["./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"],
+    "bundleConfig": "./webpack.webflow.js",
+    "globals": "./src/globals.webflow.ts"
+  }
+}
